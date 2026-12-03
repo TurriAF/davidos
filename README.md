@@ -2,7 +2,7 @@
 
 **El portfolio de David Aguilar Fernández, desarrollador web junior, con forma de sistema operativo propio.**
 
-🔗 **https://davidaguilar.netlify.app**
+🔗 **https://davidos-portfolio.netlify.app**
 
 ![DavidOS](docs/screenshot.png)
 
